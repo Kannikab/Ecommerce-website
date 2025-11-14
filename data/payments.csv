@@ -1,0 +1,31 @@
+payment_id,order_id,payment_method,payment_status
+8001,5001,Credit Card,Completed
+8002,5002,Gift Card,Completed
+8003,5003,Credit Card,Completed
+8004,5004,Credit Card,Completed
+8005,5005,Bank Transfer,Completed
+8006,5006,Bank Transfer,Completed
+8007,5007,Gift Card,Completed
+8008,5008,Credit Card,Failed
+8009,5009,Bank Transfer,Failed
+8010,5010,PayPal,Completed
+8011,5011,Credit Card,Pending
+8012,5012,Bank Transfer,Completed
+8013,5013,PayPal,Completed
+8014,5014,PayPal,Completed
+8015,5015,Credit Card,Completed
+8016,5016,Gift Card,Completed
+8017,5017,Bank Transfer,Pending
+8018,5018,Bank Transfer,Completed
+8019,5019,PayPal,Pending
+8020,5020,Credit Card,Completed
+8021,5021,Gift Card,Completed
+8022,5022,PayPal,Completed
+8023,5023,Gift Card,Pending
+8024,5024,PayPal,Completed
+8025,5025,Gift Card,Failed
+8026,5026,PayPal,Completed
+8027,5027,Gift Card,Failed
+8028,5028,Bank Transfer,Completed
+8029,5029,Gift Card,Completed
+8030,5030,PayPal,Completed
